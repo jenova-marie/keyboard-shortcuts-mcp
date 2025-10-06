@@ -2,6 +2,8 @@
 
 A Model Context Protocol (MCP) server that provides keyboard shortcuts for various operating systems, desktop environments, and applications. Uses Claude Opus for intelligent natural language querying of shortcuts.
 
+**Primary Use Case**: Designed to support [Claude's Computer Use tool](https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool) by providing accurate, context-aware keyboard shortcuts for automated computer interactions.
+
 ## Features
 
 - 🔍 **Intelligent Search**: Uses Claude Opus to understand natural language queries
