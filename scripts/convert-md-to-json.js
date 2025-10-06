@@ -1,45 +1,56 @@
 #!/usr/bin/env node
 
-import { readFileSync, writeFileSync, readdirSync, statSync } from 'fs';
+import { readFileSync, writeFileSync, readdirSync, statSync, mkdirSync } from 'fs';
 import { join, dirname, basename, relative } from 'path';
 import { fileURLToPath } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = dirname(__filename);
 const dataDir = join(__dirname, '..', 'data');
+const docsDir = join(__dirname, '..', 'docs');
 
-function parseMdToJson(mdContent, filePath) {
+function parseMdToJson(mdContent, filePath, metadata = null) {
   const lines = mdContent.split('\n');
   const categories = [];
   let currentCategory = null;
 
-  // Extract metadata from file path
-  const relativePath = relative(dataDir, filePath);
-  const parts = relativePath.split('/');
+  // Use provided metadata or extract from file path
+  let os, desktop, application, fileName;
 
-  const os = parts[0]; // ubuntu
-  const type = parts[1]; // desktops, apps, tools
-  let desktop = null;
-  let application = null;
+  if (metadata) {
+    os = metadata.os;
+    desktop = metadata.desktop || null;
+    application = metadata.application || null;
+    fileName = metadata.file;
+  } else {
+    // Extract from file path
+    const relativePath = relative(dataDir, filePath);
+    const parts = relativePath.split('/');
 
-  if (type === 'desktops') {
-    desktop = parts[2]; // gnome
-  } else if (type === 'apps') {
-    const appCategory = parts[2]; // browser, editor, etc
-    application = basename(filePath, '.md');
-  } else if (type === 'tools') {
-    application = basename(filePath, '.md');
+    os = parts[0]; // ubuntu
+    const type = parts[1]; // desktops, apps, tools
+    desktop = null;
+    application = null;
+
+    if (type === 'desktops') {
+      desktop = parts[2]; // gnome
+    } else if (type === 'apps') {
+      application = basename(filePath, '.md');
+    } else if (type === 'tools') {
+      application = basename(filePath, '.md');
+    }
+
+    fileName = basename(filePath, '.md');
   }
 
-  const fileName = basename(filePath, '.md');
-
   for (const line of lines) {
-    // Skip title line
-    if (line.startsWith('# ')) continue;
+    // Skip title lines and TOC
+    if (line.startsWith('# ') || line.startsWith('- [')) continue;
+    if (line.trim() === '---') continue; // Skip dividers
 
-    // Category header
+    // Main category header (##)
     if (line.startsWith('## ')) {
-      if (currentCategory) {
+      if (currentCategory && currentCategory.shortcuts.length > 0) {
         categories.push(currentCategory);
       }
       currentCategory = {
@@ -49,11 +60,31 @@ function parseMdToJson(mdContent, filePath) {
       continue;
     }
 
-    // Shortcut line: - `keys` - description
-    const match = line.match(/^-\s+`([^`]+)`\s+-\s+(.+)$/);
+    // Sub-category header (###) - append to current category name
+    if (line.startsWith('### ')) {
+      if (currentCategory && currentCategory.shortcuts.length > 0) {
+        categories.push(currentCategory);
+      }
+      const subName = line.replace('### ', '').trim();
+      // Keep parent category context if exists
+      const parentName = currentCategory ? currentCategory.name.split(' - ')[0] : '';
+      currentCategory = {
+        name: parentName ? `${parentName} - ${subName}` : subName,
+        shortcuts: []
+      };
+      continue;
+    }
+
+    // Shortcut patterns:
+    // - `keys` - description
+    // - **keys** - description (bold format)
+    const match1 = line.match(/^-\s+`([^`]+)`\s+-\s+(.+)$/);
+    const match2 = line.match(/^-\s+\*\*([^*]+)\*\*\s+-\s+(.+)$/);
+
+    const match = match1 || match2;
     if (match && currentCategory) {
       currentCategory.shortcuts.push({
-        keys: match[1],
+        keys: match[1].trim(),
         description: match[2].trim()
       });
     }
@@ -104,12 +135,39 @@ function findMdFiles(dir) {
   return files;
 }
 
+// Convert docs/ files with manual metadata
+function convertDocsFile(mdFileName, metadata) {
+  const mdPath = join(docsDir, mdFileName);
+  const outputDir = join(dataDir, metadata.os, 'desktops', metadata.desktop);
+
+  try {
+    mkdirSync(outputDir, { recursive: true });
+
+    const mdContent = readFileSync(mdPath, 'utf-8');
+    const jsonData = parseMdToJson(mdContent, mdPath, metadata);
+    const jsonPath = join(outputDir, `${metadata.file}.json`);
+
+    writeFileSync(jsonPath, JSON.stringify(jsonData, null, 2));
+    console.log(`✓ Converted: docs/${mdFileName} → ${relative(dataDir, jsonPath)}`);
+  } catch (error) {
+    console.error(`✗ Failed: docs/${mdFileName}`, error.message);
+  }
+}
+
 // Main execution
 const mdFiles = findMdFiles(dataDir);
-console.log(`Found ${mdFiles.length} markdown files to convert\n`);
+console.log(`Found ${mdFiles.length} markdown files in data/ to convert\n`);
 
 for (const mdFile of mdFiles) {
   convertFile(mdFile);
 }
+
+// Convert KDE shortcuts for Ubuntu
+console.log('\nConverting docs/ files...\n');
+convertDocsFile('kde.md', {
+  os: 'ubuntu',
+  desktop: 'kde',
+  file: 'kde-shortcuts'
+});
 
 console.log(`\n✓ Conversion complete!`);

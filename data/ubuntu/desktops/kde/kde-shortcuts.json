@@ -1,0 +1,1950 @@
+{
+  "os": "ubuntu",
+  "desktop": "kde",
+  "application": null,
+  "file": "kde-shortcuts",
+  "categories": [
+    {
+      "name": "System & Core Operations - Essential System Commands",
+      "shortcuts": [
+        {
+          "keys": "Alt + F1",
+          "description": "Open Application Launcher"
+        },
+        {
+          "keys": "Alt + F2",
+          "description": "Open KRunner (Command Runner)"
+        },
+        {
+          "keys": "Alt + Space",
+          "description": "Open KRunner (alternative)"
+        },
+        {
+          "keys": "Ctrl + Alt + L",
+          "description": "Lock Screen"
+        },
+        {
+          "keys": "Ctrl + Alt + Del",
+          "description": "Show Leave Options (Logout/Shutdown)"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + Del",
+          "description": "Logout Immediately (no confirmation)"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgDn",
+          "description": "Force Shutdown"
+        },
+        {
+          "keys": "Alt + F4",
+          "description": "Close Window"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit Application (in most apps)"
+        },
+        {
+          "keys": "Ctrl + Alt + Esc",
+          "description": "Kill Window (click to kill)"
+        }
+      ]
+    },
+    {
+      "name": "System & Core Operations - System Settings & Control",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + I",
+          "description": "Open System Settings (default in some distros)"
+        },
+        {
+          "keys": "Alt + F3",
+          "description": "Window Operations Menu"
+        },
+        {
+          "keys": "Ctrl + F12",
+          "description": "Show Desktop"
+        },
+        {
+          "keys": "Meta/Super + Tab",
+          "description": "Walk Through Windows"
+        },
+        {
+          "keys": "Alt + Tab",
+          "description": "Walk Through Windows (alternative)"
+        },
+        {
+          "keys": "Meta/Super + Shift + Tab",
+          "description": "Walk Through Windows (Reverse)"
+        }
+      ]
+    },
+    {
+      "name": "System & Core Operations - Session & Power Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + L",
+          "description": "Lock Screen"
+        },
+        {
+          "keys": "Meta/Super + L",
+          "description": "Lock Screen (alternative)"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgUp",
+          "description": "Suspend System"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgDn",
+          "description": "Hibernate System"
+        }
+      ]
+    },
+    {
+      "name": "KRunner (Application Launcher) - KRunner Activation",
+      "shortcuts": [
+        {
+          "keys": "Alt + F2",
+          "description": "Open KRunner"
+        },
+        {
+          "keys": "Alt + Space",
+          "description": "Open KRunner (alternative)"
+        },
+        {
+          "keys": "Esc",
+          "description": "Close KRunner"
+        }
+      ]
+    },
+    {
+      "name": "KRunner (Application Launcher) - KRunner Commands & Plugins",
+      "shortcuts": [
+        {
+          "keys": "Type application name",
+          "description": "Launch application"
+        },
+        {
+          "keys": "#hex",
+          "description": "Convert hex (e.g., \"#FF00FF\")"
+        },
+        {
+          "keys": "term [query]",
+          "description": "Search and define terms"
+        },
+        {
+          "keys": "spell [word]",
+          "description": "Spell checker"
+        },
+        {
+          "keys": "web [query]",
+          "description": "Web search"
+        },
+        {
+          "keys": "wiki [query]",
+          "description": "Wikipedia search"
+        },
+        {
+          "keys": "location",
+          "description": "Show location/weather"
+        },
+        {
+          "keys": "time",
+          "description": "Show time/date"
+        },
+        {
+          "keys": "kill [process]",
+          "description": "Kill process"
+        }
+      ]
+    },
+    {
+      "name": "KRunner (Application Launcher) - KRunner Navigation",
+      "shortcuts": [
+        {
+          "keys": "↑/↓",
+          "description": "Navigate results"
+        },
+        {
+          "keys": "Enter",
+          "description": "Execute selected result"
+        },
+        {
+          "keys": "Shift + Enter",
+          "description": "Execute in terminal"
+        },
+        {
+          "keys": "Ctrl + Enter",
+          "description": "Run as different user"
+        },
+        {
+          "keys": "Tab",
+          "description": "Autocomplete"
+        },
+        {
+          "keys": "Ctrl + J/K",
+          "description": "Navigate results (vim-style)"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - Core Dolphin Commands",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New Window"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "New Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New Folder"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close Tab/Window"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit Dolphin"
+        },
+        {
+          "keys": "F4",
+          "description": "Open Terminal in current directory"
+        },
+        {
+          "keys": "Shift + F4",
+          "description": "Open Terminal as root"
+        },
+        {
+          "keys": "F3",
+          "description": "Split View"
+        },
+        {
+          "keys": "Ctrl + Shift + T",
+          "description": "Reopen Closed Tab"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - Dolphin Navigation",
+      "shortcuts": [
+        {
+          "keys": "Alt + Up",
+          "description": "Go to Parent Directory"
+        },
+        {
+          "keys": "Alt + Down",
+          "description": "Open selected folder"
+        },
+        {
+          "keys": "Alt + Left",
+          "description": "Back"
+        },
+        {
+          "keys": "Alt + Right",
+          "description": "Forward"
+        },
+        {
+          "keys": "Alt + Home",
+          "description": "Go to Home Directory"
+        },
+        {
+          "keys": "Backspace",
+          "description": "Go to Parent Directory (alternative)"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Edit Location/Path bar"
+        },
+        {
+          "keys": "/",
+          "description": "Type to navigate to path"
+        },
+        {
+          "keys": "~",
+          "description": "Go to Home Directory (in location bar)"
+        },
+        {
+          "keys": "Ctrl + G",
+          "description": "Go to Folder (type path)"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - Dolphin View Options",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + 1",
+          "description": "Icons View"
+        },
+        {
+          "keys": "Ctrl + 2",
+          "description": "Compact View"
+        },
+        {
+          "keys": "Ctrl + 3",
+          "description": "Details View"
+        },
+        {
+          "keys": "F9",
+          "description": "Show/Hide Places Panel"
+        },
+        {
+          "keys": "F11",
+          "description": "Toggle Fullscreen"
+        },
+        {
+          "keys": "Ctrl + Shift + .",
+          "description": "Show Hidden Files"
+        },
+        {
+          "keys": "Ctrl + M",
+          "description": "Show/Hide Menubar"
+        },
+        {
+          "keys": "Ctrl + Shift + M",
+          "description": "Show/Hide Location Bar"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "F2",
+          "description": "Rename"
+        },
+        {
+          "keys": "Shift + Delete",
+          "description": "Delete Permanently (bypass trash)"
+        },
+        {
+          "keys": "Delete",
+          "description": "Move to Trash"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Duplicate"
+        },
+        {
+          "keys": "Alt + Enter",
+          "description": "Properties"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Properties (alternative)"
+        },
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Copy Location/Path"
+        },
+        {
+          "keys": "Ctrl + Alt + C",
+          "description": "Copy Selected URLs"
+        },
+        {
+          "keys": "F10",
+          "description": "Create New Menu"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - File Selection",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Select All"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Deselect All"
+        },
+        {
+          "keys": "Ctrl + +",
+          "description": "Select by Pattern"
+        },
+        {
+          "keys": "Ctrl + -",
+          "description": "Deselect by Pattern"
+        },
+        {
+          "keys": "Ctrl + Click",
+          "description": "Add/Remove from selection"
+        },
+        {
+          "keys": "Shift + Click",
+          "description": "Select range"
+        },
+        {
+          "keys": "Space",
+          "description": "Preview/Quick Look (if enabled)"
+        },
+        {
+          "keys": "Ctrl + Shift + I",
+          "description": "Invert Selection"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - Dolphin Search",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find Files"
+        },
+        {
+          "keys": "Ctrl + Shift + F",
+          "description": "Find in Files (content search)"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Filter/Search in current folder"
+        },
+        {
+          "keys": "F6",
+          "description": "Focus location bar"
+        }
+      ]
+    },
+    {
+      "name": "Dolphin File Manager - Dolphin Special Functions",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + E",
+          "description": "Edit Mode (mass rename)"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Shift + F5",
+          "description": "Copy Files to..."
+        },
+        {
+          "keys": "F5",
+          "description": "Reload/Refresh"
+        },
+        {
+          "keys": "Ctrl + B",
+          "description": "Add to Places"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Replace in Files"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Basic Window Controls",
+      "shortcuts": [
+        {
+          "keys": "Alt + F4",
+          "description": "Close Window"
+        },
+        {
+          "keys": "Alt + F3",
+          "description": "Window Operations Menu"
+        },
+        {
+          "keys": "Alt + Space",
+          "description": "Window Operations Menu (alternative)"
+        },
+        {
+          "keys": "Meta/Super + PgUp",
+          "description": "Maximize Window"
+        },
+        {
+          "keys": "Meta/Super + PgDn",
+          "description": "Minimize Window"
+        },
+        {
+          "keys": "Alt + F5",
+          "description": "Unmaximize/Restore Window"
+        },
+        {
+          "keys": "Alt + F7",
+          "description": "Move Window (arrow keys to move)"
+        },
+        {
+          "keys": "Alt + F8",
+          "description": "Resize Window (arrow keys to resize)"
+        },
+        {
+          "keys": "Alt + F11",
+          "description": "Toggle Fullscreen"
+        },
+        {
+          "keys": "Alt + F9",
+          "description": "Minimize Window"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Window Positioning & Tiling",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + Left",
+          "description": "Quick Tile Window Left"
+        },
+        {
+          "keys": "Meta/Super + Right",
+          "description": "Quick Tile Window Right"
+        },
+        {
+          "keys": "Meta/Super + Up",
+          "description": "Maximize Window"
+        },
+        {
+          "keys": "Meta/Super + Down",
+          "description": "Minimize Window"
+        },
+        {
+          "keys": "Meta/Super + PgUp",
+          "description": "Maximize Window (alternative)"
+        },
+        {
+          "keys": "Ctrl + Meta/Super + Left",
+          "description": "Move Window to Left Screen"
+        },
+        {
+          "keys": "Ctrl + Meta/Super + Right",
+          "description": "Move Window to Right Screen"
+        },
+        {
+          "keys": "Meta/Super + Shift + Up",
+          "description": "Quick Tile Window Top"
+        },
+        {
+          "keys": "Meta/Super + Shift + Down",
+          "description": "Quick Tile Window Bottom"
+        },
+        {
+          "keys": "Meta/Super + Shift + Left",
+          "description": "Quick Tile Top-Left"
+        },
+        {
+          "keys": "Meta/Super + Shift + Right",
+          "description": "Quick Tile Top-Right"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Advanced Window Tiling",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + T",
+          "description": "Toggle Tiling Mode (KWin Scripts)"
+        },
+        {
+          "keys": "Meta/Super + Return",
+          "description": "Toggle Floating/Tiling"
+        },
+        {
+          "keys": "Meta/Super + H/J/K/L",
+          "description": "Move focus (vim-style, with Bismuth/Polonium)"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Window Switching & Alt+Tab",
+      "shortcuts": [
+        {
+          "keys": "Alt + Tab",
+          "description": "Walk Through Windows"
+        },
+        {
+          "keys": "Alt + Shift + Tab",
+          "description": "Walk Through Windows (Reverse)"
+        },
+        {
+          "keys": "Meta/Super + Tab",
+          "description": "Walk Through Windows (alternative)"
+        },
+        {
+          "keys": "Alt + `",
+          "description": "Walk Through Windows of Current Application"
+        },
+        {
+          "keys": "Alt + Shift + `",
+          "description": "Walk Through Windows of Current App (Reverse)"
+        },
+        {
+          "keys": "Ctrl + F9",
+          "description": "Present Windows (Current Desktop)"
+        },
+        {
+          "keys": "Ctrl + F10",
+          "description": "Present Windows (All Desktops)"
+        },
+        {
+          "keys": "Ctrl + F7",
+          "description": "Present Windows (Current App)"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Window Special Effects",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F8",
+          "description": "Show Desktop Grid"
+        },
+        {
+          "keys": "Ctrl + F9",
+          "description": "Expose/Present Windows (Current Desktop)"
+        },
+        {
+          "keys": "Ctrl + F10",
+          "description": "Expose/Present Windows (All Desktops)"
+        },
+        {
+          "keys": "Ctrl + F11",
+          "description": "Toggle Desktop Effects"
+        },
+        {
+          "keys": "Ctrl + F12",
+          "description": "Show Desktop"
+        },
+        {
+          "keys": "Meta/Super + W",
+          "description": "Overview (all windows/desktops)"
+        },
+        {
+          "keys": "Meta/Super + A",
+          "description": "Window Anim. Speed Up (if configured)"
+        },
+        {
+          "keys": "Meta/Super + Z",
+          "description": "Window Anim. Slow Down (if configured)"
+        }
+      ]
+    },
+    {
+      "name": "Window Management (KWin) - Window Rules & Behaviors",
+      "shortcuts": [
+        {
+          "keys": "Alt + F3 → More Actions → Special Window Settings",
+          "description": "Configure window rules"
+        },
+        {
+          "keys": "Alt + F3 → More Actions → Special Application Settings",
+          "description": "App-specific rules"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops & Activities - Virtual Desktop Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F1",
+          "description": "Switch to Desktop 1"
+        },
+        {
+          "keys": "Ctrl + F2",
+          "description": "Switch to Desktop 2"
+        },
+        {
+          "keys": "Ctrl + F3",
+          "description": "Switch to Desktop 3"
+        },
+        {
+          "keys": "Ctrl + F4",
+          "description": "Switch to Desktop 4"
+        },
+        {
+          "keys": "Meta/Super + Ctrl + Left",
+          "description": "Switch to Previous Desktop"
+        },
+        {
+          "keys": "Meta/Super + Ctrl + Right",
+          "description": "Switch to Next Desktop"
+        },
+        {
+          "keys": "Ctrl + F8",
+          "description": "Show Desktop Grid"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops & Activities - Virtual Desktop Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + Ins",
+          "description": "Add New Virtual Desktop"
+        },
+        {
+          "keys": "Ctrl + Alt + Del",
+          "description": "Remove Current Virtual Desktop"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops & Activities - Moving Windows Between Desktops",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + Ctrl + Shift + Left",
+          "description": "Window to Previous Desktop"
+        },
+        {
+          "keys": "Meta/Super + Ctrl + Shift + Right",
+          "description": "Window to Next Desktop"
+        },
+        {
+          "keys": "Alt + F3 → To Desktop",
+          "description": "Move window to specific desktop"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgUp",
+          "description": "Window One Desktop Up"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgDn",
+          "description": "Window One Desktop Down"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops & Activities - Activities (Plasma)",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + Q",
+          "description": "Show Activity Switcher"
+        },
+        {
+          "keys": "Meta/Super + Tab",
+          "description": "Walk Through Activities (if configured)"
+        },
+        {
+          "keys": "Meta/Super + Shift + F12",
+          "description": "Manage Activities"
+        }
+      ]
+    },
+    {
+      "name": "Screenshots & Screen Recording - Spectacle (Screenshot Tool)",
+      "shortcuts": [
+        {
+          "keys": "Print/PrtSc",
+          "description": "Capture Full Screen"
+        },
+        {
+          "keys": "Meta/Super + Print",
+          "description": "Capture Active Window"
+        },
+        {
+          "keys": "Shift + Print",
+          "description": "Capture Rectangular Region"
+        },
+        {
+          "keys": "Meta/Super + Shift + Print",
+          "description": "Screenshot GUI Tool"
+        },
+        {
+          "keys": "Ctrl + Print",
+          "description": "Capture Screen (open in editor)"
+        }
+      ]
+    },
+    {
+      "name": "Screenshots & Screen Recording - Screenshot Options (in Spectacle)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New Screenshot"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save Screenshot"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy to Clipboard"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Upload/Share"
+        },
+        {
+          "keys": "Ctrl + O",
+          "description": "Open with Application"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Annotate"
+        }
+      ]
+    },
+    {
+      "name": "Screenshots & Screen Recording - Screen Recording",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + R",
+          "description": "Start/Stop Recording (if configured)"
+        },
+        {
+          "keys": "SimpleScreenRecorder or OBS",
+          "description": "Use dedicated tools (no default shortcut)"
+        }
+      ]
+    },
+    {
+      "name": "Text Editing & Selection - Text Navigation (Standard X11)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Left",
+          "description": "Move to Beginning of Word"
+        },
+        {
+          "keys": "Ctrl + Right",
+          "description": "Move to End of Word"
+        },
+        {
+          "keys": "Home",
+          "description": "Move to Beginning of Line"
+        },
+        {
+          "keys": "End",
+          "description": "Move to End of Line"
+        },
+        {
+          "keys": "Ctrl + Home",
+          "description": "Move to Beginning of Document"
+        },
+        {
+          "keys": "Ctrl + End",
+          "description": "Move to End of Document"
+        },
+        {
+          "keys": "Ctrl + Up/Down",
+          "description": "Scroll without moving cursor (in some apps)"
+        }
+      ]
+    },
+    {
+      "name": "Text Editing & Selection - Text Selection",
+      "shortcuts": [
+        {
+          "keys": "Shift + Left/Right",
+          "description": "Select Character by Character"
+        },
+        {
+          "keys": "Shift + Ctrl + Left/Right",
+          "description": "Select Word by Word"
+        },
+        {
+          "keys": "Shift + Home/End",
+          "description": "Select to Beginning/End of Line"
+        },
+        {
+          "keys": "Shift + Ctrl + Home/End",
+          "description": "Select to Beginning/End of Document"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Select All"
+        },
+        {
+          "keys": "Double-Click",
+          "description": "Select Word"
+        },
+        {
+          "keys": "Triple-Click",
+          "description": "Select Line/Paragraph"
+        }
+      ]
+    },
+    {
+      "name": "Text Editing & Selection - Text Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "Ctrl + Shift + V",
+          "description": "Paste (Middle-Click Selection)"
+        },
+        {
+          "keys": "Ctrl + Z",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + Shift + Z",
+          "description": "Redo"
+        },
+        {
+          "keys": "Ctrl + Y",
+          "description": "Redo (alternative)"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Delete to End of Line (in terminal/Kate)"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Delete to Beginning of Line (terminal)"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Delete Previous Word (terminal)"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Delete (alternative to Delete key)"
+        }
+      ]
+    },
+    {
+      "name": "Text Editing & Selection - KDE Text Editor (Kate) Specific",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + B",
+          "description": "Toggle Bookmark"
+        },
+        {
+          "keys": "Alt + PgUp",
+          "description": "Previous Bookmark"
+        },
+        {
+          "keys": "Alt + PgDn",
+          "description": "Next Bookmark"
+        },
+        {
+          "keys": "Ctrl + Shift + F",
+          "description": "Find in Files"
+        },
+        {
+          "keys": "F3",
+          "description": "Find Next"
+        },
+        {
+          "keys": "Shift + F3",
+          "description": "Find Previous"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Replace"
+        },
+        {
+          "keys": "Ctrl + Alt + I",
+          "description": "Auto-Indent"
+        },
+        {
+          "keys": "Ctrl + Shift + V",
+          "description": "Paste from History"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Duplicate Line"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Delete Line"
+        },
+        {
+          "keys": "Alt + Shift + Up/Down",
+          "description": "Move Line Up/Down"
+        }
+      ]
+    },
+    {
+      "name": "Text Editing & Selection - Text Formatting (in supported apps)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + B",
+          "description": "Bold"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Italic"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Underline"
+        },
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Comment Line (in code editors)"
+        },
+        {
+          "keys": "Ctrl + /",
+          "description": "Toggle Comment (Kate/KDevelop)"
+        }
+      ]
+    },
+    {
+      "name": "Plasma Desktop & Widgets - Desktop & Panel Control",
+      "shortcuts": [
+        {
+          "keys": "Alt + D, L",
+          "description": "Lock Widgets"
+        },
+        {
+          "keys": "Alt + D, R",
+          "description": "Remove Widget"
+        },
+        {
+          "keys": "Right-Click Desktop → Add Widgets",
+          "description": "Add new widget"
+        },
+        {
+          "keys": "Alt + D, S",
+          "description": "Desktop Settings"
+        },
+        {
+          "keys": "Ctrl + F12",
+          "description": "Show Desktop"
+        },
+        {
+          "keys": "Meta/Super + D",
+          "description": "Show Desktop (alternative)"
+        }
+      ]
+    },
+    {
+      "name": "Plasma Desktop & Widgets - Panel Shortcuts",
+      "shortcuts": [
+        {
+          "keys": "Alt + F1",
+          "description": "Open Application Launcher"
+        },
+        {
+          "keys": "Ctrl + Escape",
+          "description": "System Activity (Task Manager)"
+        },
+        {
+          "keys": "Meta/Super + =",
+          "description": "Show KRunner Calculator"
+        },
+        {
+          "keys": "Meta/Super + V",
+          "description": "Clipboard History (Klipper)"
+        }
+      ]
+    },
+    {
+      "name": "Plasma Desktop & Widgets - Widget Interactions",
+      "shortcuts": [
+        {
+          "keys": "Drag Widget",
+          "description": "Move widget"
+        },
+        {
+          "keys": "Hover + Scroll",
+          "description": "Interact with widget"
+        },
+        {
+          "keys": "Right-Click Widget",
+          "description": "Widget options"
+        },
+        {
+          "keys": "Mouse Wheel on Panel",
+          "description": "Switch desktops (if configured)"
+        }
+      ]
+    },
+    {
+      "name": "Plasma Desktop & Widgets - System Tray & Notifications",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + N",
+          "description": "Show Notifications (if configured)"
+        },
+        {
+          "keys": "Click System Tray Icon",
+          "description": "Expand system tray"
+        },
+        {
+          "keys": "Middle-Click Notification",
+          "description": "Dismiss"
+        },
+        {
+          "keys": "Ctrl + N",
+          "description": "Clear All Notifications (in notification widget)"
+        }
+      ]
+    },
+    {
+      "name": "Konsole (Terminal) - Konsole Window Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New Window"
+        },
+        {
+          "keys": "Ctrl + Shift + T",
+          "description": "New Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + W",
+          "description": "Close Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + Q",
+          "description": "Quit Konsole"
+        },
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Duplicate Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Rename Tab"
+        },
+        {
+          "keys": "Shift + Left/Right",
+          "description": "Switch to Previous/Next Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + Left/Right",
+          "description": "Move Tab Left/Right"
+        }
+      ]
+    },
+    {
+      "name": "Konsole (Terminal) - Konsole Split Views",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + _",
+          "description": "Split View Top/Bottom"
+        },
+        {
+          "keys": "Ctrl + Shift + E",
+          "description": "Close Active View"
+        },
+        {
+          "keys": "Ctrl + Shift + O",
+          "description": "Expand/Collapse Active View"
+        },
+        {
+          "keys": "Ctrl + Shift + [",
+          "description": "Previous View"
+        },
+        {
+          "keys": "Ctrl + Shift + ]",
+          "description": "Next View"
+        },
+        {
+          "keys": "Ctrl + Shift + Arrow Keys",
+          "description": "Navigate Split Views"
+        }
+      ]
+    },
+    {
+      "name": "Konsole (Terminal) - Konsole Text & Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + Shift + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "Ctrl + Shift + F",
+          "description": "Find"
+        },
+        {
+          "keys": "F3",
+          "description": "Find Next"
+        },
+        {
+          "keys": "Shift + F3",
+          "description": "Find Previous"
+        },
+        {
+          "keys": "Ctrl + Shift + U",
+          "description": "Clear Scrollback"
+        },
+        {
+          "keys": "Ctrl + Shift + K",
+          "description": "Clear Scrollback and Reset"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Clear Screen (shell command)"
+        }
+      ]
+    },
+    {
+      "name": "Konsole (Terminal) - Konsole View & Settings",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + +/-",
+          "description": "Increase/Decrease Font Size"
+        },
+        {
+          "keys": "Ctrl + Shift + M",
+          "description": "Toggle Menubar"
+        },
+        {
+          "keys": "F11",
+          "description": "Toggle Fullscreen"
+        },
+        {
+          "keys": "Ctrl + Shift + X",
+          "description": "Monitor for Activity"
+        },
+        {
+          "keys": "Ctrl + Shift + I",
+          "description": "Edit Current Profile"
+        },
+        {
+          "keys": "Ctrl + Shift + S",
+          "description": "Configure Shortcuts"
+        }
+      ]
+    },
+    {
+      "name": "Konsole (Terminal) - Terminal Control (Shell)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + C",
+          "description": "Interrupt/Cancel Current Command"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Exit/EOF (close shell)"
+        },
+        {
+          "keys": "Ctrl + Z",
+          "description": "Suspend Current Process"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Beginning of Line"
+        },
+        {
+          "keys": "Ctrl + E",
+          "description": "End of Line"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Delete to End of Line"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Delete to Beginning of Line"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Delete Previous Word"
+        },
+        {
+          "keys": "Ctrl + Y",
+          "description": "Paste (yank) Deleted Text"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Reverse Search History"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Previous Command"
+        },
+        {
+          "keys": "Ctrl + N",
+          "description": "Next Command"
+        },
+        {
+          "keys": "Alt + .",
+          "description": "Insert Last Argument"
+        }
+      ]
+    },
+    {
+      "name": "Web Browsers - Firefox (Default in Many KDE Distros)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + L",
+          "description": "Focus Address Bar"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Focus Search Bar"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "New Tab"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + T",
+          "description": "Reopen Closed Tab"
+        },
+        {
+          "keys": "Ctrl + Tab",
+          "description": "Next Tab"
+        },
+        {
+          "keys": "Ctrl + Shift + Tab",
+          "description": "Previous Tab"
+        },
+        {
+          "keys": "Ctrl + 1-8",
+          "description": "Switch to Tab 1-8"
+        },
+        {
+          "keys": "Ctrl + 9",
+          "description": "Switch to Last Tab"
+        },
+        {
+          "keys": "Alt + Left/Right",
+          "description": "Back/Forward"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Hard Reload (bypass cache)"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Find in Page"
+        },
+        {
+          "keys": "Ctrl + G",
+          "description": "Find Next"
+        },
+        {
+          "keys": "Ctrl + Shift + G",
+          "description": "Find Previous"
+        },
+        {
+          "keys": "/",
+          "description": "Quick Find (type to search)"
+        },
+        {
+          "keys": "'",
+          "description": "Quick Find Links Only"
+        }
+      ]
+    },
+    {
+      "name": "Web Browsers - Firefox Window & View",
+      "shortcuts": [
+        {
+          "keys": "F11",
+          "description": "Fullscreen"
+        },
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New Private Window"
+        },
+        {
+          "keys": "Ctrl + Shift + P",
+          "description": "New Private Window (alternative)"
+        },
+        {
+          "keys": "Ctrl + +/-",
+          "description": "Zoom In/Out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Reset Zoom"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "View Page Source"
+        },
+        {
+          "keys": "Ctrl + Shift + I",
+          "description": "Developer Tools"
+        },
+        {
+          "keys": "Ctrl + Shift + K",
+          "description": "Web Console"
+        },
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Inspector"
+        }
+      ]
+    },
+    {
+      "name": "Web Browsers - Firefox Bookmarks & Downloads",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + D",
+          "description": "Bookmark Current Page"
+        },
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Bookmark All Tabs"
+        },
+        {
+          "keys": "Ctrl + Shift + O",
+          "description": "Library (History/Bookmarks)"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "History Sidebar"
+        },
+        {
+          "keys": "Ctrl + B",
+          "description": "Bookmarks Sidebar"
+        },
+        {
+          "keys": "Ctrl + J",
+          "description": "Downloads"
+        },
+        {
+          "keys": "Ctrl + Shift + Y",
+          "description": "Downloads (alternative)"
+        }
+      ]
+    },
+    {
+      "name": "Web Browsers - Konqueror (KDE Native Browser)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New Window"
+        },
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New Tab"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close Tab"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Clear Location Bar"
+        },
+        {
+          "keys": "Ctrl + Enter",
+          "description": "Duplicate Window"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Reload All Tabs"
+        },
+        {
+          "keys": "Shift + Escape",
+          "description": "Stop Loading"
+        }
+      ]
+    },
+    {
+      "name": "Accessibility & Navigation - Accessibility Features",
+      "shortcuts": [
+        {
+          "keys": "Alt + Shift + Print",
+          "description": "Toggle Screen Reader (if enabled)"
+        },
+        {
+          "keys": "Meta/Super + Alt + K",
+          "description": "Toggle Screen Keyboard"
+        },
+        {
+          "keys": "Alt + Shift + Num Lock",
+          "description": "Toggle Mouse Keys"
+        },
+        {
+          "keys": "Shift 5 times",
+          "description": "Toggle Sticky Keys (in some configs)"
+        },
+        {
+          "keys": "Num Lock held 5 seconds",
+          "description": "Toggle Mouse Keys (alternative)"
+        }
+      ]
+    },
+    {
+      "name": "Accessibility & Navigation - Keyboard Navigation (Universal)",
+      "shortcuts": [
+        {
+          "keys": "Tab",
+          "description": "Move to Next Control"
+        },
+        {
+          "keys": "Shift + Tab",
+          "description": "Move to Previous Control"
+        },
+        {
+          "keys": "Alt + Letter",
+          "description": "Access menu item (underlined letter)"
+        },
+        {
+          "keys": "Enter",
+          "description": "Activate/Select"
+        },
+        {
+          "keys": "Space",
+          "description": "Toggle Checkbox/Radio Button"
+        },
+        {
+          "keys": "Escape",
+          "description": "Cancel/Close Dialog"
+        },
+        {
+          "keys": "F1",
+          "description": "Help"
+        },
+        {
+          "keys": "Shift + F10",
+          "description": "Context Menu"
+        },
+        {
+          "keys": "Menu Key",
+          "description": "Context Menu (on keyboards with Menu key)"
+        }
+      ]
+    },
+    {
+      "name": "Accessibility & Navigation - Mouse Keys (Keyboard Mouse Control)",
+      "shortcuts": [
+        {
+          "keys": "8/4/6/2 (numpad)",
+          "description": "Move pointer Up/Left/Right/Down"
+        },
+        {
+          "keys": "7/9/1/3 (numpad)",
+          "description": "Move pointer diagonally"
+        },
+        {
+          "keys": "5 (numpad)",
+          "description": "Click"
+        },
+        {
+          "keys": "0 (numpad)",
+          "description": "Hold mouse button"
+        },
+        {
+          "keys": ". (numpad)",
+          "description": "Release mouse button"
+        },
+        {
+          "keys": "/ (numpad)",
+          "description": "Select left button"
+        },
+        {
+          "keys": "- (numpad)",
+          "description": "Select right button"
+        },
+        {
+          "keys": "+ (numpad)",
+          "description": "Double-click"
+        }
+      ]
+    },
+    {
+      "name": "Accessibility & Navigation - Focus & Window Navigation",
+      "shortcuts": [
+        {
+          "keys": "Alt + Escape",
+          "description": "Walk Through Windows (Alternative Mode)"
+        },
+        {
+          "keys": "Alt + F6",
+          "description": "Switch Between Windows of Same App"
+        },
+        {
+          "keys": "Ctrl + Alt + Arrow Keys",
+          "description": "Navigate window focus"
+        },
+        {
+          "keys": "Meta/Super + Number",
+          "description": "Activate Panel Task (if configured)"
+        }
+      ]
+    },
+    {
+      "name": "Advanced System Control - System Monitor & Processes",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Escape",
+          "description": "System Activity (KSysGuard/Plasma System Monitor)"
+        },
+        {
+          "keys": "Ctrl + Alt + Delete",
+          "description": "System Monitor (alternative in some distros)"
+        },
+        {
+          "keys": "kill [PID]",
+          "description": "In KRunner to kill process"
+        },
+        {
+          "keys": "htop or top",
+          "description": "Terminal-based process viewer"
+        }
+      ]
+    },
+    {
+      "name": "Advanced System Control - Display & Compositor",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + F1-F6",
+          "description": "Switch to TTY1-6"
+        },
+        {
+          "keys": "Ctrl + Alt + F7",
+          "description": "Return to X Server (GUI)"
+        },
+        {
+          "keys": "Ctrl + Alt + F12",
+          "description": "Toggle Compositor On/Off"
+        },
+        {
+          "keys": "Alt + Shift + F12",
+          "description": "Suspend Compositor"
+        }
+      ]
+    },
+    {
+      "name": "Advanced System Control - Audio & Media Keys",
+      "shortcuts": [
+        {
+          "keys": "XF86AudioPlay",
+          "description": "Play/Pause"
+        },
+        {
+          "keys": "XF86AudioNext",
+          "description": "Next Track"
+        },
+        {
+          "keys": "XF86AudioPrev",
+          "description": "Previous Track"
+        },
+        {
+          "keys": "XF86AudioRaiseVolume",
+          "description": "Volume Up"
+        },
+        {
+          "keys": "XF86AudioLowerVolume",
+          "description": "Volume Down"
+        },
+        {
+          "keys": "XF86AudioMute",
+          "description": "Mute/Unmute"
+        },
+        {
+          "keys": "Shift + Volume Keys",
+          "description": "Fine Volume Control (if configured)"
+        }
+      ]
+    },
+    {
+      "name": "Advanced System Control - KDE Connect & Integration",
+      "shortcuts": [
+        {
+          "keys": "Meta/Super + C",
+          "description": "KDE Connect (if configured)"
+        },
+        {
+          "keys": "Meta/Super + S",
+          "description": "Share via KDE Connect"
+        }
+      ]
+    },
+    {
+      "name": "Advanced System Control - Power Management & Sessions",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + L",
+          "description": "Lock Screen"
+        },
+        {
+          "keys": "Ctrl + Alt + Delete",
+          "description": "Leave Menu"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + Delete",
+          "description": "Logout Immediately"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgUp",
+          "description": "Suspend"
+        },
+        {
+          "keys": "Ctrl + Alt + Shift + PgDn",
+          "description": "Hibernate"
+        },
+        {
+          "keys": "loginctl suspend/hibernate",
+          "description": "Command-line power management"
+        }
+      ]
+    },
+    {
+      "name": "KDE Applications Shortcuts - Ark (Archive Manager)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New Archive"
+        },
+        {
+          "keys": "Ctrl + O",
+          "description": "Open Archive"
+        },
+        {
+          "keys": "Ctrl + E",
+          "description": "Extract"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "Test Archive"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Add Files"
+        }
+      ]
+    },
+    {
+      "name": "KDE Applications Shortcuts - Okular (PDF Viewer)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + +/-",
+          "description": "Zoom In/Out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Zoom to 100%"
+        },
+        {
+          "keys": "Space/Shift + Space",
+          "description": "Scroll Down/Up"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Find Text"
+        },
+        {
+          "keys": "F6",
+          "description": "Presentation Mode"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Annotations"
+        }
+      ]
+    },
+    {
+      "name": "KDE Applications Shortcuts - Gwenview (Image Viewer)",
+      "shortcuts": [
+        {
+          "keys": "Space",
+          "description": "Next Image"
+        },
+        {
+          "keys": "Backspace",
+          "description": "Previous Image"
+        },
+        {
+          "keys": "F",
+          "description": "Fullscreen"
+        },
+        {
+          "keys": "Escape",
+          "description": "Exit Fullscreen"
+        },
+        {
+          "keys": "+/-",
+          "description": "Zoom In/Out"
+        },
+        {
+          "keys": "Ctrl + M",
+          "description": "Toggle Menubar"
+        },
+        {
+          "keys": "Shift + Delete",
+          "description": "Delete Image"
+        }
+      ]
+    },
+    {
+      "name": "KDE Applications Shortcuts - KWrite/Kate (Text Editor)",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New File"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save"
+        },
+        {
+          "keys": "Ctrl + Shift + S",
+          "description": "Save As"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Find"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Replace"
+        },
+        {
+          "keys": "F7",
+          "description": "Spell Check"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Auto-Indent Selection"
+        }
+      ]
+    },
+    {
+      "name": "Pro Tips - Hidden Shortcuts & Features",
+      "shortcuts": [
+        {
+          "keys": "Middle-Click Desktop",
+          "description": "Application Menu (if configured)"
+        },
+        {
+          "keys": "Mouse Wheel on Volume Icon",
+          "description": "Adjust volume"
+        },
+        {
+          "keys": "Ctrl + Mouse Wheel on Desktop",
+          "description": "Zoom desktop (if enabled)"
+        },
+        {
+          "keys": "Drag File to Konsole",
+          "description": "Paste path"
+        },
+        {
+          "keys": "Shift + Drag File",
+          "description": "Move instead of copy"
+        },
+        {
+          "keys": "Ctrl + Shift + Drag File",
+          "description": "Create link"
+        },
+        {
+          "keys": "Alt + Drag Window",
+          "description": "Move window from anywhere"
+        },
+        {
+          "keys": "Alt + Right-Click Window",
+          "description": "Resize window from anywhere"
+        }
+      ]
+    },
+    {
+      "name": "Pro Tips - Window Manager Gestures",
+      "shortcuts": [
+        {
+          "keys": "Alt + Left-Click + Drag",
+          "description": "Move Window"
+        },
+        {
+          "keys": "Alt + Right-Click + Drag",
+          "description": "Resize Window"
+        },
+        {
+          "keys": "Alt + Middle-Click",
+          "description": "Lower/Raise Window"
+        },
+        {
+          "keys": "Alt + Mouse Wheel",
+          "description": "Change Window Opacity (if enabled)"
+        }
+      ]
+    },
+    {
+      "name": "Pro Tips - Efficiency Shortcuts",
+      "shortcuts": [
+        {
+          "keys": "Double-Tap Meta/Super",
+          "description": "Application Launcher (if configured)"
+        },
+        {
+          "keys": "Meta/Super + 1,2,3...",
+          "description": "Launch pinned tasks"
+        },
+        {
+          "keys": "Ctrl + Shift + Escape",
+          "description": "System Monitor"
+        },
+        {
+          "keys": "Meta/Super + E",
+          "description": "Default File Manager (if configured)"
+        }
+      ]
+    },
+    {
+      "name": "Customization - Recommended Custom Shortcuts",
+      "shortcuts": [
+        {
+          "keys": "Meta + Return",
+          "description": "Launch terminal"
+        },
+        {
+          "keys": "Meta + E",
+          "description": "Launch file manager"
+        },
+        {
+          "keys": "Meta + B",
+          "description": "Launch browser"
+        },
+        {
+          "keys": "Meta + M",
+          "description": "Launch mail client"
+        },
+        {
+          "keys": "Print Screen + Shift",
+          "description": "Screenshot region to clipboard"
+        }
+      ]
+    },
+    {
+      "name": "Customization - KWin Scripts & Tiling Enhancements",
+      "shortcuts": [
+        {
+          "keys": "Bismuth",
+          "description": "i3-like tiling for KWin"
+        },
+        {
+          "keys": "Polonium",
+          "description": "Automatic tiling extension"
+        },
+        {
+          "keys": "Krohnkite",
+          "description": "Dynamic tiling window manager"
+        }
+      ]
+    }
+  ]
+}
