@@ -1,0 +1,72 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "virtualbox",
+  "file": "virtualbox",
+  "categories": [
+    {
+      "name": "Host Key Operations",
+      "shortcuts": [
+        {
+          "keys": "Right Ctrl",
+          "description": "Host key (releases mouse/keyboard capture)"
+        },
+        {
+          "keys": "Host + F",
+          "description": "Toggle fullscreen"
+        },
+        {
+          "keys": "Host + L",
+          "description": "Toggle seamless mode"
+        },
+        {
+          "keys": "Host + C",
+          "description": "Toggle scaled mode"
+        },
+        {
+          "keys": "Host + Home",
+          "description": "Show VirtualBox menu"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Machine Control",
+      "shortcuts": [
+        {
+          "keys": "Host + P",
+          "description": "Pause virtual machine"
+        },
+        {
+          "keys": "Host + R",
+          "description": "Reset virtual machine"
+        },
+        {
+          "keys": "Host + Q",
+          "description": "Quit VirtualBox"
+        }
+      ]
+    },
+    {
+      "name": "Special Key Combinations",
+      "shortcuts": [
+        {
+          "keys": "Host + Del",
+          "description": "Send Ctrl+Alt+Del to guest"
+        },
+        {
+          "keys": "Host + Backspace",
+          "description": "Send Ctrl+Alt+Backspace to guest"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops",
+      "shortcuts": [
+        {
+          "keys": "Host + 1-4",
+          "description": "Switch to virtual desktop 1-4"
+        }
+      ]
+    }
+  ]
+}

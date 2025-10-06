@@ -1,0 +1,84 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "gnome-terminal",
+  "file": "gnome-terminal",
+  "categories": [
+    {
+      "name": "Window Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New terminal window"
+        },
+        {
+          "keys": "Ctrl + Shift + Q",
+          "description": "Close terminal window"
+        },
+        {
+          "keys": "F11",
+          "description": "Toggle fullscreen"
+        }
+      ]
+    },
+    {
+      "name": "Tab Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + T",
+          "description": "New tab"
+        },
+        {
+          "keys": "Ctrl + Shift + W",
+          "description": "Close tab"
+        },
+        {
+          "keys": "Ctrl + Page Up",
+          "description": "Previous tab"
+        },
+        {
+          "keys": "Ctrl + Page Down",
+          "description": "Next tab"
+        },
+        {
+          "keys": "Alt + 1-9",
+          "description": "Switch to tab 1-9"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + Shift + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "Ctrl + Shift + F",
+          "description": "Find in terminal"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + +",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "Ctrl + -",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Reset zoom"
+        }
+      ]
+    }
+  ]
+}

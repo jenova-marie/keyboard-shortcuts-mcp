@@ -1,0 +1,126 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "thunderbird",
+  "file": "thunderbird",
+  "categories": [
+    {
+      "name": "Compose",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New message"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Reply"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Reply all"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Forward"
+        },
+        {
+          "keys": "Ctrl + M",
+          "description": "New message to address"
+        },
+        {
+          "keys": "Ctrl + Enter",
+          "description": "Send message"
+        }
+      ]
+    },
+    {
+      "name": "Message Management",
+      "shortcuts": [
+        {
+          "keys": "M",
+          "description": "Mark as read"
+        },
+        {
+          "keys": "U",
+          "description": "Mark as unread"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Mark all read"
+        },
+        {
+          "keys": "S",
+          "description": "Star message"
+        },
+        {
+          "keys": "J",
+          "description": "Mark as junk"
+        },
+        {
+          "keys": "Shift + J",
+          "description": "Mark as not junk"
+        }
+      ]
+    },
+    {
+      "name": "Organization",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Copy to folder"
+        },
+        {
+          "keys": "Ctrl + Shift + M",
+          "description": "Move to folder"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "N",
+          "description": "Next message"
+        },
+        {
+          "keys": "P",
+          "description": "Previous message"
+        },
+        {
+          "keys": "F5",
+          "description": "Get messages"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + K",
+          "description": "Focus search"
+        },
+        {
+          "keys": "Ctrl + Shift + K",
+          "description": "Search messages"
+        }
+      ]
+    },
+    {
+      "name": "Other",
+      "shortcuts": [
+        {
+          "keys": "F",
+          "description": "Forward message inline"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "View source"
+        },
+        {
+          "keys": "Ctrl + Shift + B",
+          "description": "Address book"
+        }
+      ]
+    }
+  ]
+}

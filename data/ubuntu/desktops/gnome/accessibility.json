@@ -1,0 +1,136 @@
+{
+  "os": "ubuntu",
+  "desktop": "gnome",
+  "application": null,
+  "file": "accessibility",
+  "categories": [
+    {
+      "name": "Screen Reader (Orca)",
+      "shortcuts": [
+        {
+          "keys": "Orca + Space",
+          "description": "Activate/silence Orca (Orca key = Insert or Caps Lock)"
+        },
+        {
+          "keys": "Orca + H",
+          "description": "Learn mode (shows keyboard shortcuts)"
+        },
+        {
+          "keys": "Orca + S",
+          "description": "Orca settings"
+        },
+        {
+          "keys": "Orca + F",
+          "description": "Find"
+        },
+        {
+          "keys": "Orca + ;",
+          "description": "Speak entire window"
+        },
+        {
+          "keys": "Orca + Enter",
+          "description": "Speak current item"
+        },
+        {
+          "keys": "Orca + Delete",
+          "description": "Speak previous line"
+        },
+        {
+          "keys": "Orca + Insert",
+          "description": "Speak next line"
+        },
+        {
+          "keys": "Ctrl",
+          "description": "Interrupt speech"
+        },
+        {
+          "keys": "Insert + F1-F12",
+          "description": "Custom bookmark locations"
+        },
+        {
+          "keys": "Insert + Alt + F1-F12",
+          "description": "Jump to bookmark"
+        }
+      ]
+    },
+    {
+      "name": "On-Screen Keyboard",
+      "shortcuts": [
+        {
+          "keys": "Super + Alt + K",
+          "description": "Toggle on-screen keyboard (if shortcut configured)"
+        }
+      ]
+    },
+    {
+      "name": "Sticky Keys",
+      "shortcuts": []
+    },
+    {
+      "name": "Mouse Keys",
+      "shortcuts": [
+        {
+          "keys": "Numpad 5",
+          "description": "Click"
+        },
+        {
+          "keys": "Numpad /",
+          "description": "Left click mode"
+        },
+        {
+          "keys": "Numpad *",
+          "description": "Middle click mode"
+        },
+        {
+          "keys": "Numpad -",
+          "description": "Right click mode"
+        },
+        {
+          "keys": "Numpad +",
+          "description": "Double click"
+        },
+        {
+          "keys": "Numpad 0",
+          "description": "Hold button"
+        },
+        {
+          "keys": "Numpad .",
+          "description": "Release button"
+        },
+        {
+          "keys": "Numpad 8,4,6,2",
+          "description": "Move mouse up/left/right/down"
+        },
+        {
+          "keys": "Numpad 7,9,1,3",
+          "description": "Move diagonally"
+        }
+      ]
+    },
+    {
+      "name": "Visual Aids",
+      "shortcuts": [
+        {
+          "keys": "Alt + Shift + Print Screen",
+          "description": "Toggle high contrast"
+        },
+        {
+          "keys": "Super + Alt + S",
+          "description": "Toggle screen reader"
+        },
+        {
+          "keys": "Super + Alt + 8",
+          "description": "Toggle zoom"
+        },
+        {
+          "keys": "Alt + Super + +",
+          "description": "Zoom in (when zoom enabled)"
+        },
+        {
+          "keys": "Alt + Super + -",
+          "description": "Zoom out (when zoom enabled)"
+        }
+      ]
+    }
+  ]
+}

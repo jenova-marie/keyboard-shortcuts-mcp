@@ -1,0 +1,165 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "vim",
+  "file": "vim",
+  "categories": [
+    {
+      "name": "Mode Switching",
+      "shortcuts": [
+        {
+          "keys": "i",
+          "description": "Insert before cursor"
+        },
+        {
+          "keys": "I",
+          "description": "Insert at line start"
+        },
+        {
+          "keys": "a",
+          "description": "Append after cursor"
+        },
+        {
+          "keys": "A",
+          "description": "Append at line end"
+        },
+        {
+          "keys": "o",
+          "description": "New line below"
+        },
+        {
+          "keys": "O",
+          "description": "New line above"
+        },
+        {
+          "keys": "Esc",
+          "description": "Return to normal mode"
+        },
+        {
+          "keys": "v",
+          "description": "Visual mode"
+        },
+        {
+          "keys": "V",
+          "description": "Visual line mode"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Visual block mode"
+        }
+      ]
+    },
+    {
+      "name": "Navigation (Normal Mode)",
+      "shortcuts": [
+        {
+          "keys": "h",
+          "description": "Left"
+        },
+        {
+          "keys": "j",
+          "description": "Down"
+        },
+        {
+          "keys": "k",
+          "description": "Up"
+        },
+        {
+          "keys": "l",
+          "description": "Right"
+        },
+        {
+          "keys": "w",
+          "description": "Next word"
+        },
+        {
+          "keys": "b",
+          "description": "Previous word"
+        },
+        {
+          "keys": "0",
+          "description": "Go to line start"
+        },
+        {
+          "keys": "$",
+          "description": "Go to line end"
+        },
+        {
+          "keys": "gg",
+          "description": "Go to first line"
+        },
+        {
+          "keys": "G",
+          "description": "Go to last line"
+        }
+      ]
+    },
+    {
+      "name": "Editing (Normal Mode)",
+      "shortcuts": [
+        {
+          "keys": "dd",
+          "description": "Delete line"
+        },
+        {
+          "keys": "yy",
+          "description": "Yank (copy) line"
+        },
+        {
+          "keys": "p",
+          "description": "Paste after"
+        },
+        {
+          "keys": "P",
+          "description": "Paste before"
+        },
+        {
+          "keys": "u",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Redo"
+        }
+      ]
+    },
+    {
+      "name": "Search (Normal Mode)",
+      "shortcuts": [
+        {
+          "keys": "/",
+          "description": "Search forward"
+        },
+        {
+          "keys": "?",
+          "description": "Search backward"
+        },
+        {
+          "keys": "n",
+          "description": "Next search result"
+        },
+        {
+          "keys": "N",
+          "description": "Previous search result"
+        }
+      ]
+    },
+    {
+      "name": "File Operations (Command Mode)",
+      "shortcuts": [
+        {
+          "keys": ":w",
+          "description": "Save"
+        },
+        {
+          "keys": ":q",
+          "description": "Quit"
+        },
+        {
+          "keys": ":q!",
+          "description": "Quit without saving"
+        }
+      ]
+    }
+  ]
+}

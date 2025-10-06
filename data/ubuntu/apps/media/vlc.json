@@ -1,0 +1,143 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "vlc",
+  "file": "vlc",
+  "categories": [
+    {
+      "name": "Playback",
+      "shortcuts": [
+        {
+          "keys": "Space",
+          "description": "Play/pause"
+        },
+        {
+          "keys": "S",
+          "description": "Stop"
+        },
+        {
+          "keys": "N",
+          "description": "Next item"
+        },
+        {
+          "keys": "P",
+          "description": "Previous item"
+        },
+        {
+          "keys": "E",
+          "description": "Next frame"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "F",
+          "description": "Fullscreen"
+        },
+        {
+          "keys": "Esc",
+          "description": "Exit fullscreen"
+        },
+        {
+          "keys": "Z",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "X",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Hide controls"
+        }
+      ]
+    },
+    {
+      "name": "Volume",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + ↑/↓",
+          "description": "Volume up/down"
+        },
+        {
+          "keys": "M",
+          "description": "Mute"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + →",
+          "description": "Fast forward"
+        },
+        {
+          "keys": "Ctrl + ←",
+          "description": "Rewind"
+        },
+        {
+          "keys": "Shift + →",
+          "description": "Jump 3 seconds forward"
+        },
+        {
+          "keys": "Shift + ←",
+          "description": "Jump 3 seconds back"
+        },
+        {
+          "keys": "Alt + →",
+          "description": "Jump 10 seconds forward"
+        },
+        {
+          "keys": "Alt + ←",
+          "description": "Jump 10 seconds back"
+        }
+      ]
+    },
+    {
+      "name": "Information",
+      "shortcuts": [
+        {
+          "keys": "T",
+          "description": "Show time"
+        }
+      ]
+    },
+    {
+      "name": "Audio & Subtitles",
+      "shortcuts": [
+        {
+          "keys": "A",
+          "description": "Audio track"
+        },
+        {
+          "keys": "S",
+          "description": "Subtitle track"
+        },
+        {
+          "keys": "G/H",
+          "description": "Subtitle delay +/-"
+        },
+        {
+          "keys": "J/K",
+          "description": "Audio delay +/-"
+        }
+      ]
+    },
+    {
+      "name": "Advanced",
+      "shortcuts": [
+        {
+          "keys": "D",
+          "description": "Deinterlace"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit"
+        }
+      ]
+    }
+  ]
+}

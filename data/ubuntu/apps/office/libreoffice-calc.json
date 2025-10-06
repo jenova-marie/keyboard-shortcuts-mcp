@@ -1,0 +1,109 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "libreoffice-calc",
+  "file": "libreoffice-calc",
+  "categories": [
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Home",
+          "description": "Go to cell A1"
+        },
+        {
+          "keys": "Ctrl + End",
+          "description": "Go to last used cell"
+        },
+        {
+          "keys": "Ctrl + Page Up",
+          "description": "Previous sheet"
+        },
+        {
+          "keys": "Ctrl + Page Down",
+          "description": "Next sheet"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "F2",
+          "description": "Edit cell"
+        },
+        {
+          "keys": "Ctrl + ;",
+          "description": "Insert current date"
+        },
+        {
+          "keys": "Ctrl + Shift + ;",
+          "description": "Insert current time"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Fill down"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Fill right"
+        }
+      ]
+    },
+    {
+      "name": "Formatting",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + 1",
+          "description": "Format as number"
+        },
+        {
+          "keys": "Ctrl + Shift + 2",
+          "description": "Format as time"
+        },
+        {
+          "keys": "Ctrl + Shift + 3",
+          "description": "Format as date"
+        },
+        {
+          "keys": "Ctrl + Shift + 4",
+          "description": "Format as currency"
+        },
+        {
+          "keys": "Ctrl + Shift + 5",
+          "description": "Format as percentage"
+        }
+      ]
+    },
+    {
+      "name": "Formulas",
+      "shortcuts": [
+        {
+          "keys": "F4",
+          "description": "Toggle absolute/relative reference"
+        },
+        {
+          "keys": "F9",
+          "description": "Recalculate"
+        },
+        {
+          "keys": "Alt + ↓",
+          "description": "Open autocomplete list"
+        }
+      ]
+    },
+    {
+      "name": "Selection",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + Space",
+          "description": "Select all cells"
+        },
+        {
+          "keys": "Ctrl + /",
+          "description": "Select array formula range"
+        }
+      ]
+    }
+  ]
+}

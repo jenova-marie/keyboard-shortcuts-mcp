@@ -1,0 +1,113 @@
+{
+  "os": "ubuntu",
+  "desktop": "gnome",
+  "application": null,
+  "file": "shell",
+  "categories": [
+    {
+      "name": "Line Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Move to beginning of line"
+        },
+        {
+          "keys": "Ctrl + E",
+          "description": "Move to end of line"
+        },
+        {
+          "keys": "Alt + F",
+          "description": "Move forward one word"
+        },
+        {
+          "keys": "Alt + B",
+          "description": "Move backward one word"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + U",
+          "description": "Delete from cursor to beginning"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Delete from cursor to end"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Delete word before cursor"
+        },
+        {
+          "keys": "Alt + D",
+          "description": "Delete word after cursor"
+        },
+        {
+          "keys": "Ctrl + Y",
+          "description": "Paste deleted text"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "Swap last two characters"
+        },
+        {
+          "keys": "Alt + T",
+          "description": "Swap last two words"
+        },
+        {
+          "keys": "Ctrl + _",
+          "description": "Undo last edit"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + R",
+          "description": "Reverse search history"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Forward search history (may need `stty -ixon`)"
+        },
+        {
+          "keys": "Ctrl + G",
+          "description": "Escape from search"
+        }
+      ]
+    },
+    {
+      "name": "Screen",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + L",
+          "description": "Clear screen"
+        }
+      ]
+    },
+    {
+      "name": "Process Control",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + C",
+          "description": "Interrupt/kill process (SIGINT)"
+        },
+        {
+          "keys": "Ctrl + Z",
+          "description": "Suspend process (SIGTSTP)"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "EOF (exit shell if line empty)"
+        },
+        {
+          "keys": "Ctrl + \\",
+          "description": "Quit process (SIGQUIT, creates core dump)"
+        }
+      ]
+    }
+  ]
+}

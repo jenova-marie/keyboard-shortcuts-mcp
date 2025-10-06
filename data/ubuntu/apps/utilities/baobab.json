@@ -1,0 +1,55 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "baobab",
+  "file": "baobab",
+  "categories": [
+    {
+      "name": "Scanning",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + O",
+          "description": "Scan folder"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Scan home"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Rescan"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Scan all filesystems"
+        },
+        {
+          "keys": "Ctrl + Alt + F",
+          "description": "Scan filesystem"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + E",
+          "description": "Expand all"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Collapse all"
+        }
+      ]
+    },
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Delete",
+          "description": "Move to trash (selected folder/file)"
+        }
+      ]
+    }
+  ]
+}

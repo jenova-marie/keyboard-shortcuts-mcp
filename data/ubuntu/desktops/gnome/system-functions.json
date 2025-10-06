@@ -1,0 +1,76 @@
+{
+  "os": "ubuntu",
+  "desktop": "gnome",
+  "application": null,
+  "file": "system-functions",
+  "categories": [
+    {
+      "name": "System Actions",
+      "shortcuts": [
+        {
+          "keys": "Super + L",
+          "description": "Lock screen"
+        },
+        {
+          "keys": "Ctrl + Alt + L",
+          "description": "Lock screen (alternative)"
+        },
+        {
+          "keys": "Ctrl + Alt + Del",
+          "description": "Log out dialog"
+        },
+        {
+          "keys": "Ctrl + Alt + T",
+          "description": "Open terminal"
+        }
+      ]
+    },
+    {
+      "name": "Screenshots",
+      "shortcuts": [
+        {
+          "keys": "Print Screen",
+          "description": "Screenshot entire screen"
+        },
+        {
+          "keys": "Alt + Print Screen",
+          "description": "Screenshot current window"
+        },
+        {
+          "keys": "Shift + Print Screen",
+          "description": "Screenshot selected area"
+        },
+        {
+          "keys": "Ctrl + Print Screen",
+          "description": "Copy screenshot to clipboard"
+        },
+        {
+          "keys": "Ctrl + Alt + Print Screen",
+          "description": "Copy window screenshot to clipboard"
+        },
+        {
+          "keys": "Ctrl + Shift + Print Screen",
+          "description": "Copy area screenshot to clipboard"
+        }
+      ]
+    },
+    {
+      "name": "Screen Recording",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + Shift + R",
+          "description": "Start/stop recording"
+        }
+      ]
+    },
+    {
+      "name": "Display",
+      "shortcuts": [
+        {
+          "keys": "Super + P",
+          "description": "Switch display mode (mirror/extend)"
+        }
+      ]
+    }
+  ]
+}

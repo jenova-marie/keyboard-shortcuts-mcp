@@ -1,0 +1,189 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "gimp",
+  "file": "gimp",
+  "categories": [
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New image"
+        },
+        {
+          "keys": "Ctrl + O",
+          "description": "Open image"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save"
+        },
+        {
+          "keys": "Shift + Ctrl + E",
+          "description": "Export"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close image"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Z",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + Y",
+          "description": "Redo"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "Selection",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Select none"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Invert selection"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "Tab",
+          "description": "Toggle toolbox/docks"
+        },
+        {
+          "keys": "F11",
+          "description": "Fullscreen"
+        },
+        {
+          "keys": "Shift + Ctrl + E",
+          "description": "Fit image in window"
+        },
+        {
+          "keys": "1",
+          "description": "Zoom to 100%"
+        },
+        {
+          "keys": "+",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "-",
+          "description": "Zoom out"
+        }
+      ]
+    },
+    {
+      "name": "Tools",
+      "shortcuts": [
+        {
+          "keys": "R",
+          "description": "Rectangle select tool"
+        },
+        {
+          "keys": "E",
+          "description": "Ellipse select tool"
+        },
+        {
+          "keys": "F",
+          "description": "Foreground select tool"
+        },
+        {
+          "keys": "U",
+          "description": "Fuzzy select (magic wand)"
+        },
+        {
+          "keys": "Shift + O",
+          "description": "Color select"
+        },
+        {
+          "keys": "P",
+          "description": "Pencil tool"
+        },
+        {
+          "keys": "N",
+          "description": "Paintbrush"
+        },
+        {
+          "keys": "Shift + E",
+          "description": "Eraser"
+        },
+        {
+          "keys": "A",
+          "description": "Airbrush"
+        },
+        {
+          "keys": "K",
+          "description": "Ink tool"
+        },
+        {
+          "keys": "C",
+          "description": "Clone tool"
+        },
+        {
+          "keys": "O",
+          "description": "Color picker"
+        },
+        {
+          "keys": "M",
+          "description": "Move tool"
+        },
+        {
+          "keys": "Shift + C",
+          "description": "Crop tool"
+        },
+        {
+          "keys": "Shift + R",
+          "description": "Rotate tool"
+        },
+        {
+          "keys": "Shift + S",
+          "description": "Scale tool"
+        },
+        {
+          "keys": "Shift + F",
+          "description": "Flip tool"
+        },
+        {
+          "keys": "Shift + P",
+          "description": "Perspective tool"
+        },
+        {
+          "keys": "T",
+          "description": "Text tool"
+        }
+      ]
+    }
+  ]
+}

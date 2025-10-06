@@ -1,0 +1,194 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "nautilus",
+  "file": "nautilus",
+  "categories": [
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Alt + ↑",
+          "description": "Parent directory"
+        },
+        {
+          "keys": "Alt + ←",
+          "description": "Back"
+        },
+        {
+          "keys": "Alt + →",
+          "description": "Forward"
+        },
+        {
+          "keys": "Alt + Home",
+          "description": "Home directory"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Edit location bar (type path)"
+        },
+        {
+          "keys": "/",
+          "description": "Edit location bar (type path, alternative)"
+        },
+        {
+          "keys": "~",
+          "description": "Go to home directory (in location bar)"
+        }
+      ]
+    },
+    {
+      "name": "Tab Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + T",
+          "description": "New tab"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close tab"
+        },
+        {
+          "keys": "Ctrl + 1/2/3",
+          "description": "Switch to tab 1/2/3"
+        },
+        {
+          "keys": "Ctrl + Page Up/Down",
+          "description": "Switch tabs"
+        }
+      ]
+    },
+    {
+      "name": "Window Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New window"
+        },
+        {
+          "keys": "Ctrl + Shift + W",
+          "description": "Close window"
+        }
+      ]
+    },
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Select items matching pattern"
+        },
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "Create new folder"
+        },
+        {
+          "keys": "Ctrl + Shift + I",
+          "description": "Invert selection"
+        },
+        {
+          "keys": "F2",
+          "description": "Rename file"
+        },
+        {
+          "keys": "Delete",
+          "description": "Move to trash"
+        },
+        {
+          "keys": "Shift + Delete",
+          "description": "Permanently delete"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "Ctrl + Z",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + Shift + Z",
+          "description": "Redo"
+        }
+      ]
+    },
+    {
+      "name": "View Options",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + 1",
+          "description": "Icon view"
+        },
+        {
+          "keys": "Ctrl + 2",
+          "description": "List view"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Show/hide hidden files"
+        },
+        {
+          "keys": "Ctrl + Shift + G",
+          "description": "Show/hide grid (icon view)"
+        },
+        {
+          "keys": "Ctrl + =",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "Ctrl + -",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Reset zoom"
+        },
+        {
+          "keys": "F9",
+          "description": "Toggle sidebar"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Search files"
+        }
+      ]
+    },
+    {
+      "name": "Special Actions",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Bookmark current location"
+        },
+        {
+          "keys": "Ctrl + B",
+          "description": "Show/hide bookmarks"
+        },
+        {
+          "keys": "Alt + Enter",
+          "description": "Properties"
+        },
+        {
+          "keys": "Ctrl + M",
+          "description": "Create link"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "File properties"
+        }
+      ]
+    }
+  ]
+}

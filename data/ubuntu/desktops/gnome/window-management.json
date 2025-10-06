@@ -1,0 +1,148 @@
+{
+  "os": "ubuntu",
+  "desktop": "gnome",
+  "application": null,
+  "file": "window-management",
+  "categories": [
+    {
+      "name": "Window Basics",
+      "shortcuts": [
+        {
+          "keys": "Super",
+          "description": "Open Activities Overview (search apps/windows/files)"
+        },
+        {
+          "keys": "Super + A",
+          "description": "Show Applications menu"
+        },
+        {
+          "keys": "Alt + F1",
+          "description": "Open Applications menu (alternative)"
+        },
+        {
+          "keys": "Alt + F2",
+          "description": "Run command dialog"
+        },
+        {
+          "keys": "Super + D",
+          "description": "Show desktop (minimize all windows)"
+        },
+        {
+          "keys": "Super + M",
+          "description": "Toggle notification tray"
+        }
+      ]
+    },
+    {
+      "name": "Window Switching",
+      "shortcuts": [
+        {
+          "keys": "Alt + Tab",
+          "description": "Switch between applications"
+        },
+        {
+          "keys": "Alt + Shift + Tab",
+          "description": "Switch between applications (reverse)"
+        },
+        {
+          "keys": "Super + Tab",
+          "description": "Switch between applications (alternative)"
+        }
+      ]
+    },
+    {
+      "name": "Window Control",
+      "shortcuts": [
+        {
+          "keys": "Alt + F4",
+          "description": "Close current window"
+        },
+        {
+          "keys": "Alt + F5",
+          "description": "Unmaximize window"
+        },
+        {
+          "keys": "Alt + F7",
+          "description": "Move window (then use arrow keys)"
+        },
+        {
+          "keys": "Alt + F8",
+          "description": "Resize window (then use arrow keys)"
+        },
+        {
+          "keys": "Alt + F9",
+          "description": "Minimize window"
+        },
+        {
+          "keys": "Alt + F10",
+          "description": "Maximize window"
+        },
+        {
+          "keys": "Super + ↑",
+          "description": "Maximize window"
+        },
+        {
+          "keys": "Super + ↓",
+          "description": "Restore/unmaximize window"
+        },
+        {
+          "keys": "Super + ←",
+          "description": "Tile window to left half"
+        },
+        {
+          "keys": "Super + →",
+          "description": "Tile window to right half"
+        },
+        {
+          "keys": "Super + H",
+          "description": "Hide window (minimize)"
+        }
+      ]
+    },
+    {
+      "name": "Virtual Desktops/Workspaces",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + ↑",
+          "description": "Switch to workspace above"
+        },
+        {
+          "keys": "Ctrl + Alt + ↓",
+          "description": "Switch to workspace below"
+        },
+        {
+          "keys": "Ctrl + Alt + ←",
+          "description": "Switch to workspace left"
+        },
+        {
+          "keys": "Ctrl + Alt + →",
+          "description": "Switch to workspace right"
+        },
+        {
+          "keys": "Shift + Ctrl + Alt + ↑",
+          "description": "Move window to workspace above"
+        },
+        {
+          "keys": "Shift + Ctrl + Alt + ↓",
+          "description": "Move window to workspace below"
+        },
+        {
+          "keys": "Shift + Ctrl + Alt + ←",
+          "description": "Move window to workspace left"
+        },
+        {
+          "keys": "Shift + Ctrl + Alt + →",
+          "description": "Move window to workspace right"
+        },
+        {
+          "keys": "Super + Page Up",
+          "description": "Switch to workspace above (alternative)"
+        },
+        {
+          "keys": "Super + Page Down",
+          "description": "Switch to workspace below (alternative)"
+        }
+      ]
+    }
+  ]
+}

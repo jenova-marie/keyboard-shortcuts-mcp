@@ -1,0 +1,88 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "evolution",
+  "file": "evolution",
+  "categories": [
+    {
+      "name": "Compose",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New message"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Reply to sender"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Reply to all"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Forward message"
+        }
+      ]
+    },
+    {
+      "name": "Message Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + U",
+          "description": "Mark as unread"
+        },
+        {
+          "keys": "!",
+          "description": "Mark as important"
+        },
+        {
+          "keys": "Ctrl + J",
+          "description": "Mark as junk"
+        },
+        {
+          "keys": "Ctrl + Shift + J",
+          "description": "Mark as not junk"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Delete message"
+        }
+      ]
+    },
+    {
+      "name": "Organization",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + V",
+          "description": "Move to folder"
+        },
+        {
+          "keys": "Ctrl + Shift + Y",
+          "description": "Copy to folder"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": ".",
+          "description": "Next unread message"
+        },
+        {
+          "keys": ",",
+          "description": "Previous unread message"
+        },
+        {
+          "keys": "Ctrl + .",
+          "description": "Next flagged message"
+        },
+        {
+          "keys": "Ctrl + ,",
+          "description": "Previous flagged message"
+        }
+      ]
+    }
+  ]
+}

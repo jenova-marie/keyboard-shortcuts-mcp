@@ -1,0 +1,68 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "remmina",
+  "file": "remmina",
+  "categories": [
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + F",
+          "description": "Toggle fullscreen"
+        },
+        {
+          "keys": "Ctrl + Alt + T",
+          "description": "Toggle toolbar"
+        },
+        {
+          "keys": "Ctrl + Alt + +",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "Ctrl + Alt + -",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + Alt + 0",
+          "description": "Reset zoom"
+        }
+      ]
+    },
+    {
+      "name": "Window Control",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + G",
+          "description": "Grab keyboard"
+        },
+        {
+          "keys": "Ctrl + Alt + M",
+          "description": "Minimize window"
+        }
+      ]
+    },
+    {
+      "name": "Connection",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + D",
+          "description": "Disconnect"
+        },
+        {
+          "keys": "Ctrl + Alt + Enter",
+          "description": "Toggle dynamic resolution"
+        }
+      ]
+    },
+    {
+      "name": "Special Keys",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Alt + K",
+          "description": "Send Ctrl+Alt+Del to remote"
+        }
+      ]
+    }
+  ]
+}

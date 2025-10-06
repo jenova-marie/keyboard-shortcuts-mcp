@@ -1,0 +1,179 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "libreoffice-writer",
+  "file": "libreoffice-writer",
+  "categories": [
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New document"
+        },
+        {
+          "keys": "Ctrl + O",
+          "description": "Open"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save"
+        },
+        {
+          "keys": "Ctrl + Shift + S",
+          "description": "Save as"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close document"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Z",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + Y",
+          "description": "Redo"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Find & replace"
+        },
+        {
+          "keys": "F7",
+          "description": "Spell check"
+        }
+      ]
+    },
+    {
+      "name": "Text Formatting",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + B",
+          "description": "Bold"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Italic"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Underline"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Double underline"
+        },
+        {
+          "keys": "Ctrl + Shift + P",
+          "description": "Superscript"
+        },
+        {
+          "keys": "Ctrl + Shift + B",
+          "description": "Subscript"
+        }
+      ]
+    },
+    {
+      "name": "Paragraph Formatting",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + L",
+          "description": "Align left"
+        },
+        {
+          "keys": "Ctrl + E",
+          "description": "Align center"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Align right"
+        },
+        {
+          "keys": "Ctrl + J",
+          "description": "Justify"
+        },
+        {
+          "keys": "Ctrl + 1",
+          "description": "Single line spacing"
+        },
+        {
+          "keys": "Ctrl + 2",
+          "description": "Double line spacing"
+        },
+        {
+          "keys": "Ctrl + 5",
+          "description": "1.5 line spacing"
+        },
+        {
+          "keys": "Ctrl + M",
+          "description": "Increase indent"
+        },
+        {
+          "keys": "Ctrl + Shift + M",
+          "description": "Decrease indent"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "F5",
+          "description": "Navigator"
+        }
+      ]
+    },
+    {
+      "name": "Special",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Enter",
+          "description": "Page break"
+        },
+        {
+          "keys": "Ctrl + Shift + Enter",
+          "description": "Column break"
+        }
+      ]
+    }
+  ]
+}

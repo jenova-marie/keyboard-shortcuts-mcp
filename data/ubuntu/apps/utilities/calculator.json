@@ -1,0 +1,51 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "calculator",
+  "file": "calculator",
+  "categories": [
+    {
+      "name": "Clipboard",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy result"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "History",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Delete history"
+        }
+      ]
+    },
+    {
+      "name": "Modes",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + R",
+          "description": "Toggle basic/advanced"
+        },
+        {
+          "keys": "Ctrl + F",
+          "description": "Toggle financial mode"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Toggle programming mode"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Toggle keyboard mode"
+        }
+      ]
+    }
+  ]
+}

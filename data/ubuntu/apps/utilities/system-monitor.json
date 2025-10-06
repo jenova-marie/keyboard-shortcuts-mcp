@@ -1,0 +1,43 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "system-monitor",
+  "file": "system-monitor",
+  "categories": [
+    {
+      "name": "Search & Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find process"
+        },
+        {
+          "keys": "Ctrl + R",
+          "description": "Refresh"
+        }
+      ]
+    },
+    {
+      "name": "Process Control",
+      "shortcuts": [
+        {
+          "keys": "Delete",
+          "description": "End process"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Kill process"
+        }
+      ]
+    },
+    {
+      "name": "Window",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit"
+        }
+      ]
+    }
+  ]
+}

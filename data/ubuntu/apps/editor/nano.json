@@ -1,0 +1,84 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "nano",
+  "file": "nano",
+  "categories": [
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + O",
+          "description": "Save (WriteOut)"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Exit"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + K",
+          "description": "Cut line"
+        },
+        {
+          "keys": "Ctrl + U",
+          "description": "Paste"
+        },
+        {
+          "keys": "Alt + U",
+          "description": "Undo"
+        },
+        {
+          "keys": "Alt + E",
+          "description": "Redo"
+        },
+        {
+          "keys": "Alt + A",
+          "description": "Start selection"
+        },
+        {
+          "keys": "Alt + 6",
+          "description": "Copy selection"
+        }
+      ]
+    },
+    {
+      "name": "Search & Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + W",
+          "description": "Search"
+        },
+        {
+          "keys": "Alt + W",
+          "description": "Search next"
+        },
+        {
+          "keys": "Ctrl + \\",
+          "description": "Replace"
+        },
+        {
+          "keys": "Ctrl + _",
+          "description": "Go to line number"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Show cursor position"
+        }
+      ]
+    },
+    {
+      "name": "Help",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + G",
+          "description": "Help"
+        }
+      ]
+    }
+  ]
+}

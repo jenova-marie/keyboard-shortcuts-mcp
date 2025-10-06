@@ -1,0 +1,93 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "evince",
+  "file": "evince",
+  "categories": [
+    {
+      "name": "Search",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find"
+        },
+        {
+          "keys": "Ctrl + Shift + G",
+          "description": "Find previous"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Home",
+          "description": "First page"
+        },
+        {
+          "keys": "End",
+          "description": "Last page"
+        },
+        {
+          "keys": "Ctrl + L",
+          "description": "Go to page number"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "-",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Best fit"
+        },
+        {
+          "keys": "Ctrl + 1",
+          "description": "Fit width"
+        },
+        {
+          "keys": "F9",
+          "description": "Show/hide sidebar"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "Show/hide toolbar"
+        },
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Show/hide properties"
+        }
+      ]
+    },
+    {
+      "name": "Rotation",
+      "shortcuts": [
+        {
+          "keys": "R",
+          "description": "Rotate clockwise"
+        },
+        {
+          "keys": "Shift + R",
+          "description": "Rotate counter-clockwise"
+        }
+      ]
+    },
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + S",
+          "description": "Save copy"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        }
+      ]
+    }
+  ]
+}

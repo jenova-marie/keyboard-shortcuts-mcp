@@ -1,0 +1,58 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "libreoffice-impress",
+  "file": "libreoffice-impress",
+  "categories": [
+    {
+      "name": "Presentation Mode",
+      "shortcuts": [
+        {
+          "keys": "F5",
+          "description": "Start presentation"
+        },
+        {
+          "keys": "Shift + F5",
+          "description": "Start from current slide"
+        },
+        {
+          "keys": "Esc",
+          "description": "End presentation"
+        },
+        {
+          "keys": "Home",
+          "description": "First slide (in presentation)"
+        },
+        {
+          "keys": "End",
+          "description": "Last slide (in presentation)"
+        },
+        {
+          "keys": "B",
+          "description": "Black screen (in presentation)"
+        },
+        {
+          "keys": "W",
+          "description": "White screen (in presentation)"
+        }
+      ]
+    },
+    {
+      "name": "Editing Mode",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + M",
+          "description": "New slide"
+        },
+        {
+          "keys": "Page Down",
+          "description": "Next slide"
+        },
+        {
+          "keys": "Page Up",
+          "description": "Previous slide"
+        }
+      ]
+    }
+  ]
+}

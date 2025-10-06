@@ -1,0 +1,76 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "eog",
+  "file": "eog",
+  "categories": [
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Home",
+          "description": "First image"
+        },
+        {
+          "keys": "End",
+          "description": "Last image"
+        }
+      ]
+    },
+    {
+      "name": "View",
+      "shortcuts": [
+        {
+          "keys": "+",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "-",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "1",
+          "description": "Normal size (100%)"
+        },
+        {
+          "keys": "F",
+          "description": "Fit to window"
+        },
+        {
+          "keys": "F11",
+          "description": "Fullscreen"
+        }
+      ]
+    },
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + W",
+          "description": "Close window"
+        },
+        {
+          "keys": "Delete",
+          "description": "Move to trash"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save"
+        }
+      ]
+    },
+    {
+      "name": "Transform",
+      "shortcuts": [
+        {
+          "keys": "L",
+          "description": "Rotate left"
+        },
+        {
+          "keys": "R",
+          "description": "Rotate right"
+        }
+      ]
+    }
+  ]
+}

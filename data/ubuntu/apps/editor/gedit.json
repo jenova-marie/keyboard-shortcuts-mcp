@@ -1,0 +1,104 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "gedit",
+  "file": "gedit",
+  "categories": [
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New document"
+        },
+        {
+          "keys": "Ctrl + O",
+          "description": "Open file"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save"
+        },
+        {
+          "keys": "Ctrl + Shift + S",
+          "description": "Save as"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close tab"
+        },
+        {
+          "keys": "Ctrl + Q",
+          "description": "Quit"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + Z",
+          "description": "Undo"
+        },
+        {
+          "keys": "Ctrl + Shift + Z",
+          "description": "Redo"
+        },
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        }
+      ]
+    },
+    {
+      "name": "Search & Navigation",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "Find and replace"
+        },
+        {
+          "keys": "Ctrl + G",
+          "description": "Go to line"
+        },
+        {
+          "keys": "Ctrl + I",
+          "description": "Go to matching bracket"
+        }
+      ]
+    },
+    {
+      "name": "Line Operations",
+      "shortcuts": [
+        {
+          "keys": "Alt + ↑/↓",
+          "description": "Move line up/down"
+        },
+        {
+          "keys": "Ctrl + D",
+          "description": "Delete line"
+        },
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Duplicate line"
+        }
+      ]
+    }
+  ]
+}

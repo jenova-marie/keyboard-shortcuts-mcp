@@ -1,0 +1,220 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "firefox",
+  "file": "firefox",
+  "categories": [
+    {
+      "name": "Tab Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + T",
+          "description": "New tab"
+        },
+        {
+          "keys": "Ctrl + W",
+          "description": "Close tab"
+        },
+        {
+          "keys": "Ctrl + Shift + T",
+          "description": "Reopen closed tab"
+        },
+        {
+          "keys": "Ctrl + Tab",
+          "description": "Next tab"
+        },
+        {
+          "keys": "Ctrl + Shift + Tab",
+          "description": "Previous tab"
+        },
+        {
+          "keys": "Alt + 1-9",
+          "description": "Switch to tab 1-9"
+        },
+        {
+          "keys": "Ctrl + 9",
+          "description": "Switch to last tab"
+        }
+      ]
+    },
+    {
+      "name": "Window Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + N",
+          "description": "New window"
+        },
+        {
+          "keys": "Ctrl + Shift + N",
+          "description": "New private window"
+        },
+        {
+          "keys": "Ctrl + Shift + W",
+          "description": "Close window"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Alt + ←",
+          "description": "Back"
+        },
+        {
+          "keys": "Alt + →",
+          "description": "Forward"
+        },
+        {
+          "keys": "Ctrl + K",
+          "description": "Focus search bar"
+        },
+        {
+          "keys": "Ctrl + Shift + R",
+          "description": "Hard reload (bypass cache)"
+        },
+        {
+          "keys": "Home",
+          "description": "Scroll to top"
+        },
+        {
+          "keys": "End",
+          "description": "Scroll to bottom"
+        },
+        {
+          "keys": "Space",
+          "description": "Page down"
+        },
+        {
+          "keys": "Shift + Space",
+          "description": "Page up"
+        }
+      ]
+    },
+    {
+      "name": "Bookmarks & History",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + D",
+          "description": "Bookmark current page"
+        },
+        {
+          "keys": "Ctrl + Shift + D",
+          "description": "Bookmark all tabs"
+        },
+        {
+          "keys": "Ctrl + Shift + B",
+          "description": "Show/hide bookmarks bar"
+        },
+        {
+          "keys": "Ctrl + H",
+          "description": "History"
+        },
+        {
+          "keys": "Ctrl + Shift + Del",
+          "description": "Clear browsing data"
+        }
+      ]
+    },
+    {
+      "name": "Page Interaction",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find in page"
+        },
+        {
+          "keys": "/",
+          "description": "Quick find (search links only)"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "Print"
+        },
+        {
+          "keys": "Ctrl + S",
+          "description": "Save page"
+        },
+        {
+          "keys": "Ctrl + +",
+          "description": "Zoom in"
+        },
+        {
+          "keys": "Ctrl + -",
+          "description": "Zoom out"
+        },
+        {
+          "keys": "Ctrl + 0",
+          "description": "Reset zoom"
+        },
+        {
+          "keys": "F11",
+          "description": "Fullscreen"
+        }
+      ]
+    },
+    {
+      "name": "Developer Tools",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + U",
+          "description": "View page source"
+        },
+        {
+          "keys": "Ctrl + Shift + J",
+          "description": "Console"
+        },
+        {
+          "keys": "Ctrl + Shift + K",
+          "description": "Web console"
+        },
+        {
+          "keys": "Ctrl + Shift + C",
+          "description": "Inspect element"
+        }
+      ]
+    },
+    {
+      "name": "Editing",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + C",
+          "description": "Copy"
+        },
+        {
+          "keys": "Ctrl + V",
+          "description": "Paste"
+        },
+        {
+          "keys": "Ctrl + X",
+          "description": "Cut"
+        }
+      ]
+    },
+    {
+      "name": "Forms",
+      "shortcuts": [
+        {
+          "keys": "Tab",
+          "description": "Next form field"
+        },
+        {
+          "keys": "Shift + Tab",
+          "description": "Previous form field"
+        },
+        {
+          "keys": "Enter",
+          "description": "Submit form/follow link"
+        },
+        {
+          "keys": "Ctrl + Enter",
+          "description": "Submit form (alternative)"
+        }
+      ]
+    }
+  ]
+}

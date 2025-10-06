@@ -1,0 +1,81 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "file-roller",
+  "file": "file-roller",
+  "categories": [
+    {
+      "name": "File Operations",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + O",
+          "description": "Open archive"
+        },
+        {
+          "keys": "Ctrl + N",
+          "description": "New archive"
+        },
+        {
+          "keys": "Ctrl + E",
+          "description": "Extract"
+        }
+      ]
+    },
+    {
+      "name": "Archive Management",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + D",
+          "description": "Delete selected files"
+        },
+        {
+          "keys": "Delete",
+          "description": "Delete selected"
+        },
+        {
+          "keys": "Ctrl + T",
+          "description": "Test archive"
+        },
+        {
+          "keys": "Ctrl + P",
+          "description": "View archive properties"
+        }
+      ]
+    },
+    {
+      "name": "Selection",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A",
+          "description": "Select all"
+        },
+        {
+          "keys": "Ctrl + Shift + A",
+          "description": "Deselect all"
+        }
+      ]
+    },
+    {
+      "name": "Search",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + F",
+          "description": "Find in archive"
+        }
+      ]
+    },
+    {
+      "name": "Navigation",
+      "shortcuts": [
+        {
+          "keys": "Alt + Up",
+          "description": "Go up one level"
+        },
+        {
+          "keys": "Alt + Home",
+          "description": "Go to root"
+        }
+      ]
+    }
+  ]
+}

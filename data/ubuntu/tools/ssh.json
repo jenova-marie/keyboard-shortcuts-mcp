@@ -1,0 +1,42 @@
+{
+  "os": "ubuntu",
+  "desktop": null,
+  "application": "ssh",
+  "file": "ssh",
+  "categories": [
+    {
+      "name": "Session Control",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + D",
+          "description": "Exit SSH session (if shell is empty)"
+        },
+        {
+          "keys": "Enter ~ .",
+          "description": "Forcefully disconnect SSH"
+        },
+        {
+          "keys": "Enter ~ Ctrl+Z",
+          "description": "Suspend SSH session"
+        },
+        {
+          "keys": "Enter ~ &",
+          "description": "Background SSH session"
+        }
+      ]
+    },
+    {
+      "name": "Screen/Tmux Integration",
+      "shortcuts": [
+        {
+          "keys": "Ctrl + A + D",
+          "description": "Detach from screen session"
+        },
+        {
+          "keys": "Ctrl + B + D",
+          "description": "Detach from tmux session"
+        }
+      ]
+    }
+  ]
+}
