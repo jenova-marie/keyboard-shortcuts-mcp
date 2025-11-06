@@ -4,6 +4,10 @@ A Model Context Protocol (MCP) server that provides keyboard shortcuts for vario
 
 **Primary Use Case**: Designed to support [Claude's Computer Use tool](https://docs.claude.com/en/docs/agents-and-tools/tool-use/computer-use-tool) by providing accurate, context-aware keyboard shortcuts for automated computer interactions.
 
+<a href="https://glama.ai/mcp/servers/@jenova-marie/keyboard-shortcuts-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@jenova-marie/keyboard-shortcuts-mcp/badge" alt="Keyboard Shortcuts Server MCP server" />
+</a>
+
 ## Features
 
 - 🔍 **Intelligent Search**: Uses Claude Opus to understand natural language queries
